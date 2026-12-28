@@ -1,0 +1,11 @@
+indian-vehicle-dataset/
+My Labels/
+review_images/
+/comparison_report.csv
+/comparison_summary.md
+/class_counts.png
+/iou_hist.png
+/qa_report.csv
+.venv/
+__pycache__/
+*.pyc
